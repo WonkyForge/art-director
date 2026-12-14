@@ -1,0 +1,100 @@
+{
+ "id": "big-word-card",
+ "title": "Giant word card",
+ "recipe": "big-word",
+ "tags": [
+  "card",
+  "bold",
+  "type only"
+ ],
+ "sizeLabel": "6 x 4 card",
+ "width": 576,
+ "height": 384,
+ "pages": [
+  {
+   "id": "p1",
+   "name": "Giant word card",
+   "bg": "#FFD000",
+   "elements": [
+    {
+     "id": "t1",
+     "type": "text",
+     "name": "Label",
+     "text": "HIGH SCHOOL MINISTRY",
+     "x": 40,
+     "y": 40,
+     "w": 300,
+     "h": 13,
+     "size": 11,
+     "font": "Inter",
+     "weight": 700,
+     "letterSpacing": 0.14
+    },
+    {
+     "id": "t2",
+     "type": "text",
+     "name": "Giant word",
+     "text": "GROW.",
+     "x": 36,
+     "y": 78,
+     "w": 510,
+     "h": 228,
+     "size": 190,
+     "font": "Bebas Neue",
+     "lineHeight": 0.85
+    },
+    {
+     "id": "r3",
+     "type": "line",
+     "name": "Rule",
+     "x": 40,
+     "y": 290,
+     "w": 496,
+     "h": 2,
+     "fill": "#141414"
+    },
+    {
+     "id": "t4",
+     "type": "text",
+     "name": "Fact 1",
+     "text": "Weekly Bible\nstudies",
+     "x": 40,
+     "y": 304,
+     "w": 150,
+     "h": 16,
+     "size": 13,
+     "font": "Inter",
+     "weight": 600,
+     "lineHeight": 1.25
+    },
+    {
+     "id": "t5",
+     "type": "text",
+     "name": "Fact 2",
+     "text": "Thursdays\n7:00 PM",
+     "x": 213,
+     "y": 304,
+     "w": 150,
+     "h": 16,
+     "size": 13,
+     "font": "Inter",
+     "weight": 600,
+     "lineHeight": 1.25
+    },
+    {
+     "id": "t6",
+     "type": "text",
+     "name": "Fact 3",
+     "text": "yourwebsite.com",
+     "x": 386,
+     "y": 304,
+     "w": 150,
+     "h": 16,
+     "size": 13,
+     "font": "Inter",
+     "weight": 600
+    }
+   ]
+  }
+ ]
+}

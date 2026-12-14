@@ -1,0 +1,25 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>Art Director print</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<script src="render.js"></script>
+<style>html,body{margin:0;padding:0;background:#fff}.sheet{break-after:page;page-break-after:always}.sheet:last-child{break-after:auto;page-break-after:auto}</style>
+</head><body>
+<script>
+// Used only for export: draws every page, one per printed sheet.
+(async function () {
+  const link = document.createElement("link"); link.rel = "stylesheet"; link.href = DMRender.FONT_URL; document.head.appendChild(link);
+  const name = new URLSearchParams(location.search).get("name");
+  const r = await fetch("/api/design?name=" + encodeURIComponent(name)).then(r => r.json());
+  const design = r.design; design.__name = name;
+  const st = document.createElement("style");
+  st.textContent = `@page{size:${design.width / 96}in ${design.height / 96}in;margin:0}`;
+  document.head.appendChild(st);
+  for (const page of design.pages) {
+    const s = document.createElement("div"); s.className = "sheet"; s.appendChild(DMRender.drawPage(page, design)); document.body.appendChild(s);
+  }
+  await document.fonts.ready;
+  await Promise.all([...document.images].map(i => i.complete ? 0 : new Promise(ok => { i.onload = i.onerror = ok; })));
+  document.body.dataset.ready = "1";
+})();
+</script>
+</body></html>

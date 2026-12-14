@@ -1,0 +1,14 @@
+{
+ "name": "My brand",
+ "colors": [
+  {"name": "Sunny gold", "hex": "#FFC23D"},
+  {"name": "Coral", "hex": "#FF6B57"},
+  {"name": "Studio blue", "hex": "#2457E6"},
+  {"name": "Ink", "hex": "#1B1F3B"},
+  {"name": "White", "hex": "#FFFFFF"},
+  {"name": "Cream", "hex": "#FFF8EC"},
+  {"name": "Light gray", "hex": "#F3F3F1"},
+  {"name": "Gray", "hex": "#6B6B6B"}
+ ],
+ "fonts": {"headline": "Sora", "body": "Inter"}
+}

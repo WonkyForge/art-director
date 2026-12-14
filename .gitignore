@@ -1,0 +1,24 @@
+# Nobody's designs, photos, chats, brand kit or private notes ever go in save points or online.
+designs/
+brand/
+chats/
+starter/
+NOTES.md
+settings.json
+library/taste.json
+# free photos each Mac downloads from Pexels (tools/starter.py)
+library/assets/*.jpg
+
+.DS_Store
+node_modules/
+.venv/
+__pycache__/
+.env
+*.key
+exports/
+downloads/
+*.mp4
+*.mov
+*.tmp
+*.part
+branding/

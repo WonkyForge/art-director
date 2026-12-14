@@ -1,0 +1,148 @@
+{
+ "id": "zine-flyer",
+ "title": "Zine poster flyer",
+ "recipe": "zine",
+ "tags": [
+  "flyer",
+  "fun",
+  "photo",
+  "handmade"
+ ],
+ "sizeLabel": "Letter flyer",
+ "width": 816,
+ "height": 1056,
+ "pages": [
+  {
+   "id": "p1",
+   "name": "Zine poster flyer",
+   "bg": "#F3F3F1",
+   "elements": [
+    {
+     "id": "r89",
+     "type": "rect",
+     "name": "Color block",
+     "x": 40,
+     "y": 90,
+     "w": 700,
+     "h": 250,
+     "fill": "#FFD000",
+     "rotation": -3
+    },
+    {
+     "id": "t90",
+     "type": "text",
+     "name": "Giant word",
+     "text": "SUMMER",
+     "x": 70,
+     "y": 108,
+     "w": 680,
+     "h": 288,
+     "size": 240,
+     "font": "Bebas Neue",
+     "lineHeight": 0.9,
+     "rotation": -3
+    },
+    {
+     "id": "i91",
+     "type": "image",
+     "name": "Photo",
+     "src": "/library/assets/sample-group.jpg",
+     "x": 380,
+     "y": 380,
+     "w": 380,
+     "h": 330,
+     "fit": "cover",
+     "rotation": 4,
+     "bg": "#FFFFFF",
+     "pad": 14,
+     "shadow": true
+    },
+    {
+     "id": "r92",
+     "type": "ellipse",
+     "name": "Sticker",
+     "x": 80,
+     "y": 400,
+     "w": 220,
+     "h": 220,
+     "fill": "#FFB7C0",
+     "rotation": -10
+    },
+    {
+     "id": "t93",
+     "type": "text",
+     "name": "Sticker words",
+     "text": "FREE\nTRIP!",
+     "x": 80,
+     "y": 455,
+     "w": 220,
+     "h": 58,
+     "size": 48,
+     "font": "Archivo Black",
+     "align": "center",
+     "lineHeight": 1.0,
+     "rotation": -10
+    },
+    {
+     "id": "t94",
+     "type": "text",
+     "name": "Handwritten note",
+     "text": "beach + friends\n+ Jesus",
+     "x": 60,
+     "y": 680,
+     "w": 320,
+     "h": 53,
+     "size": 44,
+     "font": "Caveat",
+     "weight": 700,
+     "color": "#F08020",
+     "rotation": -6,
+     "lineHeight": 1.0
+    },
+    {
+     "id": "t95",
+     "type": "text",
+     "name": "Headline",
+     "text": "Summer Beach Week",
+     "x": 60,
+     "y": 820,
+     "w": 700,
+     "h": 58,
+     "size": 48,
+     "font": "Sora",
+     "weight": 800,
+     "letterSpacing": -0.01
+    },
+    {
+     "id": "t96",
+     "type": "text",
+     "name": "Details",
+     "text": "June 14 to 20  •  Sign up by May 1  •  Ask your leader",
+     "x": 60,
+     "y": 890,
+     "w": 700,
+     "h": 24,
+     "size": 20,
+     "font": "Inter",
+     "weight": 600
+    },
+    {
+     "id": "i97",
+     "type": "text",
+     "name": "Your logo",
+     "text": "YOUR LOGO",
+     "x": 600,
+     "y": 978,
+     "w": 136,
+     "h": 19,
+     "size": 16,
+     "font": "Sora",
+     "weight": 800,
+     "letterSpacing": 0.06,
+     "color": "#141414",
+     "align": "right"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,119 @@
+{
+ "v": 1,
+ "title": "Square posts (sample)",
+ "width": 1080,
+ "height": 1080,
+ "unit": "px",
+ "note": "Practice posts made from free Pexels photos. Change anything; it's yours to play with.",
+ "pages": [
+  {
+   "id": "dog",
+   "name": "Meet the dog",
+   "bg": "#FFFFFF",
+   "elements": [
+    {
+     "id": "i2",
+     "type": "image",
+     "name": "Dog photo",
+     "src": "assets/golden-retriever.jpg",
+     "x": 0,
+     "y": 0,
+     "w": 1080,
+     "h": 1080,
+     "fit": "cover",
+     "pos": "center"
+    },
+    {
+     "id": "r1",
+     "type": "rect",
+     "name": "White card",
+     "x": 80,
+     "y": 700,
+     "w": 600,
+     "h": 300,
+     "fill": "#FFFFFF",
+     "radius": 28,
+     "shadow": true
+    },
+    {
+     "id": "t8",
+     "type": "text",
+     "name": "Headline",
+     "text": "Meet Biscuit",
+     "x": 130,
+     "y": 750,
+     "w": 500,
+     "h": 80,
+     "size": 72,
+     "font": "Sora",
+     "weight": 800,
+     "letterSpacing": -0.02,
+     "color": "#1B1F3B"
+    },
+    {
+     "id": "t9",
+     "type": "text",
+     "name": "Body",
+     "text": "Our newest neighbor says hi.\nTreats welcome.",
+     "x": 130,
+     "y": 850,
+     "w": 500,
+     "h": 90,
+     "size": 34,
+     "font": "Inter",
+     "lineHeight": 1.35,
+     "color": "#1B1F3B"
+    }
+   ]
+  },
+  {
+   "id": "fall",
+   "name": "Fall family day",
+   "bg": "#FFF8EC",
+   "elements": [
+    {
+     "id": "t10",
+     "type": "text",
+     "name": "Big word",
+     "text": "FALL",
+     "x": 80,
+     "y": 70,
+     "w": 920,
+     "h": 230,
+     "size": 240,
+     "font": "Archivo Black",
+     "weight": 400,
+     "lineHeight": 1,
+     "color": "#FF6B57"
+    },
+    {
+     "id": "i3",
+     "type": "image",
+     "name": "Family photo",
+     "src": "assets/family-park.jpg",
+     "x": 80,
+     "y": 330,
+     "w": 920,
+     "h": 560,
+     "fit": "cover",
+     "pos": "center",
+     "radius": 32
+    },
+    {
+     "id": "t11",
+     "type": "text",
+     "name": "Details",
+     "text": "Family day at the park  •  October 18",
+     "x": 80,
+     "y": 930,
+     "w": 920,
+     "h": 50,
+     "size": 40,
+     "font": "Sora",
+     "weight": 700,
+     "color": "#1B1F3B"
+    }
+   ]
+  }
+ ]
+}

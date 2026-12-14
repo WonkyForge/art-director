@@ -1,0 +1,90 @@
+{
+ "id": "big-number-card",
+ "title": "Big number card",
+ "recipe": "big-number",
+ "tags": [
+  "card",
+  "type only"
+ ],
+ "sizeLabel": "6 x 4 card",
+ "width": 576,
+ "height": 384,
+ "pages": [
+  {
+   "id": "p1",
+   "name": "Big number card",
+   "bg": "#FFFFFF",
+   "elements": [
+    {
+     "id": "t62",
+     "type": "text",
+     "name": "Number",
+     "text": "76",
+     "x": 40,
+     "y": 46,
+     "w": 260,
+     "h": 240,
+     "size": 200,
+     "font": "Sora",
+     "weight": 800,
+     "lineHeight": 1,
+     "letterSpacing": -0.04,
+     "color": "#F08020"
+    },
+    {
+     "id": "t63",
+     "type": "text",
+     "name": "Sentence",
+     "text": "free Bible studies, ready to lead right from your phone.",
+     "x": 300,
+     "y": 96,
+     "w": 236,
+     "h": 29,
+     "size": 24,
+     "font": "Sora",
+     "weight": 700,
+     "lineHeight": 1.2
+    },
+    {
+     "id": "t64",
+     "type": "text",
+     "name": "Web address",
+     "text": "yourwebsite.com",
+     "x": 300,
+     "y": 224,
+     "w": 236,
+     "h": 18,
+     "size": 15,
+     "font": "Inter",
+     "weight": 600,
+     "underline": true
+    },
+    {
+     "id": "i65",
+     "type": "text",
+     "name": "Your logo",
+     "text": "YOUR LOGO",
+     "x": 40,
+     "y": 304.0,
+     "w": 128,
+     "h": 18,
+     "size": 15,
+     "font": "Sora",
+     "weight": 800,
+     "letterSpacing": 0.06,
+     "color": "#141414"
+    },
+    {
+     "id": "r66",
+     "type": "rect",
+     "name": "Color band",
+     "x": 0,
+     "y": 374,
+     "w": 576,
+     "h": 10,
+     "fill": "#F08020"
+    }
+   ]
+  }
+ ]
+}

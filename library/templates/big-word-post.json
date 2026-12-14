@@ -1,0 +1,106 @@
+{
+ "id": "big-word-post",
+ "title": "Giant word post",
+ "recipe": "big-word",
+ "tags": [
+  "post",
+  "bold",
+  "type only"
+ ],
+ "sizeLabel": "Square post",
+ "width": 1080,
+ "height": 1080,
+ "pages": [
+  {
+   "id": "p1",
+   "name": "Giant word post",
+   "bg": "#141414",
+   "elements": [
+    {
+     "id": "t7",
+     "type": "text",
+     "name": "Label",
+     "text": "THIS FRIDAY",
+     "x": 80,
+     "y": 80,
+     "w": 600,
+     "h": 31,
+     "size": 26,
+     "font": "Inter",
+     "weight": 700,
+     "letterSpacing": 0.16,
+     "color": "#FFD000"
+    },
+    {
+     "id": "t8",
+     "type": "text",
+     "name": "Giant word",
+     "text": "PRAY.",
+     "x": 64,
+     "y": 250,
+     "w": 960,
+     "h": 552,
+     "size": 460,
+     "font": "Bebas Neue",
+     "lineHeight": 0.85,
+     "color": "#FFFFFF"
+    },
+    {
+     "id": "r9",
+     "type": "line",
+     "name": "Rule",
+     "x": 80,
+     "y": 860,
+     "w": 920,
+     "h": 4,
+     "fill": "#FFD000"
+    },
+    {
+     "id": "t10",
+     "type": "text",
+     "name": "Fact 1",
+     "text": "Prayer walk\naround campus",
+     "x": 80,
+     "y": 890,
+     "w": 280,
+     "h": 34,
+     "size": 28,
+     "font": "Inter",
+     "weight": 600,
+     "color": "#FFFFFF",
+     "lineHeight": 1.25
+    },
+    {
+     "id": "t11",
+     "type": "text",
+     "name": "Fact 2",
+     "text": "Meet at the\nflagpole, 7 AM",
+     "x": 400,
+     "y": 890,
+     "w": 280,
+     "h": 34,
+     "size": 28,
+     "font": "Inter",
+     "weight": 600,
+     "color": "#FFFFFF",
+     "lineHeight": 1.25
+    },
+    {
+     "id": "t12",
+     "type": "text",
+     "name": "Fact 3",
+     "text": "Bring a\nfriend",
+     "x": 720,
+     "y": 890,
+     "w": 280,
+     "h": 34,
+     "size": 28,
+     "font": "Inter",
+     "weight": 600,
+     "color": "#FFD000",
+     "lineHeight": 1.25
+    }
+   ]
+  }
+ ]
+}

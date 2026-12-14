@@ -1,0 +1,121 @@
+{
+ "id": "highlighter-post",
+ "title": "Highlighter headline post",
+ "recipe": "highlighter",
+ "tags": [
+  "post",
+  "type only",
+  "clean"
+ ],
+ "sizeLabel": "Square post",
+ "width": 1080,
+ "height": 1080,
+ "pages": [
+  {
+   "id": "p1",
+   "name": "Highlighter headline post",
+   "bg": "#FFFFFF",
+   "elements": [
+    {
+     "id": "t39",
+     "type": "text",
+     "name": "Line 1",
+     "text": "Got questions",
+     "x": 80,
+     "y": 220,
+     "w": 900,
+     "h": 115,
+     "size": 96,
+     "font": "Sora",
+     "weight": 800,
+     "bg": "#FFD000",
+     "padX": 20,
+     "padY": 6,
+     "fit": "hug",
+     "letterSpacing": -0.02,
+     "lineHeight": 1.1
+    },
+    {
+     "id": "t40",
+     "type": "text",
+     "name": "Line 2",
+     "text": "about God?",
+     "x": 80,
+     "y": 360,
+     "w": 900,
+     "h": 115,
+     "size": 96,
+     "font": "Sora",
+     "weight": 800,
+     "bg": "#FFD000",
+     "padX": 20,
+     "padY": 6,
+     "fit": "hug",
+     "letterSpacing": -0.02,
+     "lineHeight": 1.1
+    },
+    {
+     "id": "t41",
+     "type": "text",
+     "name": "Line 3",
+     "text": "Let's talk.",
+     "x": 80,
+     "y": 500,
+     "w": 900,
+     "h": 115,
+     "size": 96,
+     "font": "Sora",
+     "weight": 800,
+     "bg": "#FFD000",
+     "padX": 20,
+     "padY": 6,
+     "fit": "hug",
+     "letterSpacing": -0.02,
+     "lineHeight": 1.1
+    },
+    {
+     "id": "t42",
+     "type": "text",
+     "name": "Body",
+     "text": "We meet Thursdays at lunch in Room 204.\nNo question is too big or too weird.",
+     "x": 80,
+     "y": 680,
+     "w": 820,
+     "h": 41,
+     "size": 34,
+     "font": "Inter",
+     "lineHeight": 1.45
+    },
+    {
+     "id": "t43",
+     "type": "text",
+     "name": "Handle",
+     "text": "@yourgroup",
+     "x": 80,
+     "y": 930,
+     "w": 400,
+     "h": 36,
+     "size": 30,
+     "font": "Inter",
+     "weight": 700
+    },
+    {
+     "id": "i44",
+     "type": "text",
+     "name": "Your logo",
+     "text": "YOUR LOGO",
+     "x": 864,
+     "y": 946,
+     "w": 136,
+     "h": 19,
+     "size": 16,
+     "font": "Sora",
+     "weight": 800,
+     "letterSpacing": 0.06,
+     "color": "#141414",
+     "align": "right"
+    }
+   ]
+  }
+ ]
+}

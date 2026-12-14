@@ -1,0 +1,131 @@
+{
+ "id": "sticker-collage-post",
+ "title": "Sticker collage post",
+ "recipe": "sticker-collage",
+ "tags": [
+  "post",
+  "fun",
+  "photo",
+  "handmade"
+ ],
+ "sizeLabel": "Square post",
+ "width": 1080,
+ "height": 1080,
+ "pages": [
+  {
+   "id": "p1",
+   "name": "Sticker collage post",
+   "bg": "#FFB7C0",
+   "elements": [
+    {
+     "id": "i19",
+     "type": "image",
+     "name": "Photo 1",
+     "src": "/library/assets/sample-group.jpg",
+     "x": 110,
+     "y": 300,
+     "w": 470,
+     "h": 420,
+     "fit": "cover",
+     "rotation": -6,
+     "bg": "#FFFFFF",
+     "pad": 16,
+     "shadow": true
+    },
+    {
+     "id": "i20",
+     "type": "image",
+     "name": "Photo 2",
+     "src": "/library/assets/sample-warm.svg",
+     "x": 560,
+     "y": 380,
+     "w": 400,
+     "h": 400,
+     "fit": "cover",
+     "rotation": 5,
+     "bg": "#FFFFFF",
+     "pad": 16,
+     "shadow": true
+    },
+    {
+     "id": "r21",
+     "type": "rect",
+     "name": "Tape 1",
+     "x": 250,
+     "y": 280,
+     "w": 160,
+     "h": 44,
+     "fill": "#FFD000",
+     "rotation": -12,
+     "opacity": 0.9
+    },
+    {
+     "id": "r22",
+     "type": "rect",
+     "name": "Tape 2",
+     "x": 700,
+     "y": 360,
+     "w": 160,
+     "h": 44,
+     "fill": "#FFD000",
+     "rotation": 8,
+     "opacity": 0.9
+    },
+    {
+     "id": "t23",
+     "type": "text",
+     "name": "Handwritten note",
+     "text": "you're invited!",
+     "x": 560,
+     "y": 250,
+     "w": 420,
+     "h": 77,
+     "size": 64,
+     "font": "Permanent Marker",
+     "color": "#141414",
+     "rotation": -5
+    },
+    {
+     "id": "t24",
+     "type": "text",
+     "name": "Headline",
+     "text": "Friday Night\nHangout",
+     "x": 80,
+     "y": 80,
+     "w": 700,
+     "h": 110,
+     "size": 92,
+     "font": "Sora",
+     "weight": 800,
+     "lineHeight": 1.0,
+     "letterSpacing": -0.02
+    },
+    {
+     "id": "t25",
+     "type": "text",
+     "name": "Details",
+     "text": "Fri, Oct 24  •  7 PM  •  Room 204",
+     "x": 80,
+     "y": 860,
+     "w": 920,
+     "h": 41,
+     "size": 34,
+     "font": "Inter",
+     "weight": 700
+    },
+    {
+     "id": "t26",
+     "type": "text",
+     "name": "Body",
+     "text": "Pizza, games and a short talk. Bring anyone.",
+     "x": 80,
+     "y": 920,
+     "w": 920,
+     "h": 36,
+     "size": 30,
+     "font": "Inter"
+    }
+   ]
+  }
+ ]
+}

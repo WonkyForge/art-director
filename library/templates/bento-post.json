@@ -1,0 +1,170 @@
+{
+ "id": "bento-post",
+ "title": "Bento grid post",
+ "recipe": "bento",
+ "tags": [
+  "post",
+  "organized",
+  "photo"
+ ],
+ "sizeLabel": "Square post",
+ "width": 1080,
+ "height": 1080,
+ "pages": [
+  {
+   "id": "p1",
+   "name": "Bento grid post",
+   "bg": "#F3F3F1",
+   "elements": [
+    {
+     "id": "r45",
+     "type": "rect",
+     "name": "Big tile",
+     "x": 80,
+     "y": 80,
+     "w": 560,
+     "h": 560,
+     "fill": "#007890",
+     "radius": 32
+    },
+    {
+     "id": "t46",
+     "type": "text",
+     "name": "Headline",
+     "text": "This week\nwith us",
+     "x": 120,
+     "y": 120,
+     "w": 480,
+     "h": 101,
+     "size": 84,
+     "font": "Sora",
+     "weight": 800,
+     "lineHeight": 1.0,
+     "color": "#FFFFFF",
+     "letterSpacing": -0.02
+    },
+    {
+     "id": "t47",
+     "type": "text",
+     "name": "Body",
+     "text": "Everything you need to know, in one place.",
+     "x": 120,
+     "y": 520,
+     "w": 460,
+     "h": 34,
+     "size": 28,
+     "font": "Inter",
+     "color": "#FFFFFF",
+     "lineHeight": 1.35
+    },
+    {
+     "id": "r48",
+     "type": "rect",
+     "name": "Number tile",
+     "x": 660,
+     "y": 80,
+     "w": 340,
+     "h": 270,
+     "fill": "#FFD000",
+     "radius": 32
+    },
+    {
+     "id": "t49",
+     "type": "text",
+     "name": "Number",
+     "text": "76",
+     "x": 700,
+     "y": 100,
+     "w": 280,
+     "h": 156,
+     "size": 130,
+     "font": "Sora",
+     "weight": 800,
+     "lineHeight": 1
+    },
+    {
+     "id": "t50",
+     "type": "text",
+     "name": "Number label",
+     "text": "free Bible studies",
+     "x": 700,
+     "y": 260,
+     "w": 280,
+     "h": 31,
+     "size": 26,
+     "font": "Inter",
+     "weight": 600
+    },
+    {
+     "id": "i51",
+     "type": "image",
+     "name": "Photo",
+     "src": "/library/assets/sample-group.jpg",
+     "x": 660,
+     "y": 370,
+     "w": 340,
+     "h": 270,
+     "fit": "cover",
+     "radius": 32
+    },
+    {
+     "id": "r52",
+     "type": "rect",
+     "name": "Wide tile",
+     "x": 80,
+     "y": 660,
+     "w": 920,
+     "h": 340,
+     "fill": "#F08020",
+     "radius": 32
+    },
+    {
+     "id": "t53",
+     "type": "text",
+     "name": "Label",
+     "text": "WHEN AND WHERE",
+     "x": 120,
+     "y": 700,
+     "w": 600,
+     "h": 26,
+     "size": 22,
+     "font": "Inter",
+     "weight": 700,
+     "letterSpacing": 0.14,
+     "color": "#FFFFFF"
+    },
+    {
+     "id": "t54",
+     "type": "text",
+     "name": "When and where",
+     "text": "Thursdays, 7 PM\nRoom 204",
+     "x": 120,
+     "y": 750,
+     "w": 800,
+     "h": 77,
+     "size": 64,
+     "font": "Sora",
+     "weight": 700,
+     "color": "#FFFFFF",
+     "lineHeight": 1.1
+    },
+    {
+     "id": "i55",
+     "type": "text",
+     "name": "Your logo",
+     "text": "YOUR LOGO",
+     "x": 824,
+     "y": 940,
+     "w": 136,
+     "h": 19,
+     "size": 16,
+     "font": "Sora",
+     "weight": 800,
+     "letterSpacing": 0.06,
+     "color": "#FFFFFF",
+     "align": "right"
+    }
+   ]
+  }
+ ]
+}

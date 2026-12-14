@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Art Director</title>
+<link rel="icon" type="image/png" sizes="32x32" href="/editor/icons/art-director-32.png">
+<link rel="icon" type="image/png" sizes="64x64" href="/editor/icons/art-director-64.png">
+<link rel="apple-touch-icon" href="/editor/icons/art-director-180.png">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="/editor/style.css">
+<script src="/editor/render.js"></script>
+</head>
+<body>
+<header id="top">
+  <button id="homeBtn" class="brandmark" title="All designs"><img class="dot" src="/editor/icons/art-director-64.png" alt="">Art Director</button>
+  <input id="title" spellcheck="false" title="Design name">
+  <span id="saveState" class="muted"></span>
+  <div class="grow"></div>
+  <button id="undoBtn" class="iconbtn" title="Undo (Cmd+Z)"></button>
+  <button id="redoBtn" class="iconbtn" title="Redo (Shift+Cmd+Z)"></button>
+  <div class="seg" id="modeSeg" title="Simple view or the full editor">
+    <button data-mode="simple">Simple</button><button data-mode="full">Full editor</button>
+  </div>
+  <button id="tourBtn" class="iconbtn" title="Show me around">?</button>
+  <button id="exportBtn" class="primary">Export</button>
+</header>
+
+<div id="main">
+  <nav id="rail"></nav>
+  <aside id="flyout" hidden></aside>
+  <aside id="layers" class="full-only"></aside>
+
+  <section id="stage">
+    <div id="viewport">
+      <div id="sizer">
+        <div id="pagewrap"><div id="pagehost"></div><div id="overlay"></div></div>
+      </div>
+    </div>
+    <div id="ftb" hidden></div>
+    <div id="zoombar" class="full-only"></div>
+    <div id="bottom">
+      <form id="askbar" autocomplete="off">
+        <span class="spark"></span>
+        <input id="askInput" placeholder="Ask Claude to change something...">
+        <button type="button" id="askMic" class="micbtn" title="Talk instead of typing"></button>
+        <button id="askSend" class="primary round" title="Send"></button>
+      </form>
+      <div id="pagesbar"></div>
+    </div>
+    <aside id="chat" hidden>
+      <header><span class="chattitle"></span><button class="iconbtn" id="chatClose" title="Hide the chat"></button></header>
+      <div class="chatlog" id="chatlog"></div>
+    </aside>
+    <div id="drophint" hidden>Drop pictures to add them</div>
+  </section>
+
+  <aside id="props" class="full-only"></aside>
+</div>
+<div id="toasts"></div>
+<div id="tour" hidden><div id="tourHole"></div><div id="tourBubble"><b id="tourT"></b><p id="tourP"></p>
+  <div class="tbtns"><span class="tcount" id="tourN"></span><button id="tourSkip" class="link">Skip</button><button id="tourBack" class="ghost">Back</button><button id="tourNext" class="primary">Next</button></div></div></div>
+<input type="file" id="fileInput" accept="image/*" multiple hidden>
+<script src="/editor/app.js"></script>
+</body>
+</html>

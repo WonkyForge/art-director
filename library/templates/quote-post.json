@@ -1,0 +1,81 @@
+{
+ "id": "quote-post",
+ "title": "Verse card post",
+ "recipe": "quote",
+ "tags": [
+  "post",
+  "verse",
+  "calm"
+ ],
+ "sizeLabel": "Square post",
+ "width": 1080,
+ "height": 1080,
+ "pages": [
+  {
+   "id": "p1",
+   "name": "Verse card post",
+   "bg": "#007890",
+   "elements": [
+    {
+     "id": "t67",
+     "type": "text",
+     "name": "Quote marks",
+     "text": "“",
+     "x": 70,
+     "y": 10,
+     "w": 300,
+     "h": 432,
+     "size": 360,
+     "font": "DM Serif Display",
+     "color": "#FFD000",
+     "lineHeight": 1
+    },
+    {
+     "id": "t68",
+     "type": "text",
+     "name": "Verse",
+     "text": "I can do all things through Christ which strengtheneth me.",
+     "x": 80,
+     "y": 330,
+     "w": 920,
+     "h": 91,
+     "size": 76,
+     "font": "DM Serif Display",
+     "color": "#FFFFFF",
+     "lineHeight": 1.15
+    },
+    {
+     "id": "t69",
+     "type": "text",
+     "name": "Reference",
+     "text": "PHILIPPIANS 4:13 (KJV)",
+     "x": 80,
+     "y": 800,
+     "w": 900,
+     "h": 34,
+     "size": 28,
+     "font": "Inter",
+     "weight": 700,
+     "letterSpacing": 0.16,
+     "color": "#FFD000"
+    },
+    {
+     "id": "i70",
+     "type": "text",
+     "name": "Your logo",
+     "text": "YOUR LOGO",
+     "x": 864,
+     "y": 955,
+     "w": 136,
+     "h": 19,
+     "size": 16,
+     "font": "Sora",
+     "weight": 800,
+     "letterSpacing": 0.06,
+     "color": "#FFFFFF",
+     "align": "right"
+    }
+   ]
+  }
+ ]
+}

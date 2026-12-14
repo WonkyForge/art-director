@@ -1,0 +1,182 @@
+{
+ "id": "ticket-card",
+ "title": "Event ticket card",
+ "recipe": "ticket",
+ "tags": [
+  "card",
+  "event"
+ ],
+ "sizeLabel": "6 x 4 card",
+ "width": 576,
+ "height": 384,
+ "pages": [
+  {
+   "id": "p1",
+   "name": "Event ticket card",
+   "bg": "#007890",
+   "elements": [
+    {
+     "id": "r27",
+     "type": "rect",
+     "name": "Ticket",
+     "x": 40,
+     "y": 40,
+     "w": 496,
+     "h": 304,
+     "fill": "#FFFFFF",
+     "radius": 18
+    },
+    {
+     "id": "r28",
+     "type": "ellipse",
+     "name": "Notch top",
+     "x": 171,
+     "y": 26,
+     "w": 28,
+     "h": 28,
+     "fill": "#007890"
+    },
+    {
+     "id": "r29",
+     "type": "ellipse",
+     "name": "Notch bottom",
+     "x": 171,
+     "y": 330,
+     "w": 28,
+     "h": 28,
+     "fill": "#007890"
+    },
+    {
+     "id": "r30",
+     "type": "rect",
+     "name": "Tear line",
+     "x": 184,
+     "y": 66,
+     "w": 2,
+     "h": 252,
+     "fill": "transparent",
+     "border": {
+      "w": 1,
+      "color": "#9CA3AF",
+      "style": "dashed"
+     }
+    },
+    {
+     "id": "t31",
+     "type": "text",
+     "name": "Month",
+     "text": "OCT",
+     "x": 64,
+     "y": 110,
+     "w": 100,
+     "h": 22,
+     "size": 18,
+     "font": "Inter",
+     "weight": 700,
+     "letterSpacing": 0.14,
+     "color": "#007890",
+     "align": "center"
+    },
+    {
+     "id": "t32",
+     "type": "text",
+     "name": "Day",
+     "text": "24",
+     "x": 58,
+     "y": 140,
+     "w": 112,
+     "h": 84,
+     "size": 70,
+     "font": "Sora",
+     "weight": 800,
+     "lineHeight": 1,
+     "align": "center"
+    },
+    {
+     "id": "t33",
+     "type": "text",
+     "name": "Weekday",
+     "text": "FRIDAY",
+     "x": 64,
+     "y": 230,
+     "w": 100,
+     "h": 14,
+     "size": 12,
+     "font": "Inter",
+     "weight": 700,
+     "letterSpacing": 0.14,
+     "color": "#6B6B6B",
+     "align": "center"
+    },
+    {
+     "id": "t34",
+     "type": "text",
+     "name": "Label",
+     "text": "YOU'RE INVITED",
+     "x": 214,
+     "y": 84,
+     "w": 290,
+     "h": 13,
+     "size": 11,
+     "font": "Inter",
+     "weight": 700,
+     "letterSpacing": 0.14,
+     "color": "#007890"
+    },
+    {
+     "id": "t35",
+     "type": "text",
+     "name": "Headline",
+     "text": "Fall Kickoff Night",
+     "x": 214,
+     "y": 106,
+     "w": 290,
+     "h": 36,
+     "size": 30,
+     "font": "Sora",
+     "weight": 700,
+     "lineHeight": 1.1
+    },
+    {
+     "id": "t36",
+     "type": "text",
+     "name": "When and where",
+     "text": "7:00 PM  •  Room 204",
+     "x": 214,
+     "y": 190,
+     "w": 290,
+     "h": 18,
+     "size": 15,
+     "font": "Inter",
+     "weight": 600
+    },
+    {
+     "id": "t37",
+     "type": "text",
+     "name": "Body",
+     "text": "Free pizza. Bring a friend.",
+     "x": 214,
+     "y": 216,
+     "w": 290,
+     "h": 18,
+     "size": 15,
+     "font": "Inter"
+    },
+    {
+     "id": "t38",
+     "type": "text",
+     "name": "Call to action",
+     "text": "Text JOIN to 555-0100",
+     "x": 214,
+     "y": 276,
+     "w": 290,
+     "h": 16,
+     "size": 13,
+     "font": "Inter",
+     "weight": 700,
+     "color": "#007890"
+    }
+   ]
+  }
+ ]
+}

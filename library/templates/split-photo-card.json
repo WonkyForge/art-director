@@ -1,0 +1,109 @@
+{
+ "id": "split-photo-card",
+ "title": "Photo and words card",
+ "recipe": "split-photo",
+ "tags": [
+  "card",
+  "photo"
+ ],
+ "sizeLabel": "6 x 4 card",
+ "width": 576,
+ "height": 384,
+ "pages": [
+  {
+   "id": "p1",
+   "name": "Photo and words card",
+   "bg": "#F3F3F1",
+   "elements": [
+    {
+     "id": "i13",
+     "type": "image",
+     "name": "Photo",
+     "src": "/library/assets/sample-group.jpg",
+     "x": 0,
+     "y": 0,
+     "w": 256,
+     "h": 384,
+     "fit": "cover"
+    },
+    {
+     "id": "t14",
+     "type": "text",
+     "name": "Label",
+     "text": "NEW THIS FALL",
+     "x": 296,
+     "y": 64,
+     "w": 240,
+     "h": 13,
+     "size": 11,
+     "font": "Inter",
+     "weight": 700,
+     "letterSpacing": 0.14,
+     "color": "#007890"
+    },
+    {
+     "id": "t15",
+     "type": "text",
+     "name": "Headline",
+     "text": "Find your people here.",
+     "x": 296,
+     "y": 88,
+     "w": 240,
+     "h": 36,
+     "size": 30,
+     "font": "Sora",
+     "weight": 700,
+     "lineHeight": 1.1,
+     "letterSpacing": -0.01
+    },
+    {
+     "id": "t16",
+     "type": "text",
+     "name": "Body",
+     "text": "Games, real talk and a Bible study that fits your week.",
+     "x": 296,
+     "y": 170,
+     "w": 240,
+     "h": 18,
+     "size": 15,
+     "font": "Inter",
+     "lineHeight": 1.45
+    },
+    {
+     "id": "t17",
+     "type": "text",
+     "name": "Button",
+     "text": "Sign up today",
+     "x": 296,
+     "y": 260,
+     "w": 130,
+     "h": 17,
+     "size": 14,
+     "font": "Inter",
+     "weight": 700,
+     "color": "#141414",
+     "bg": "#FFD000",
+     "padX": 18,
+     "padY": 9,
+     "radius": 99,
+     "fit": "hug"
+    },
+    {
+     "id": "i18",
+     "type": "text",
+     "name": "Your logo",
+     "text": "YOUR LOGO",
+     "x": 296,
+     "y": 322,
+     "w": 110,
+     "h": 16,
+     "size": 13,
+     "font": "Sora",
+     "weight": 800,
+     "letterSpacing": 0.06,
+     "color": "#141414"
+    }
+   ]
+  }
+ ]
+}

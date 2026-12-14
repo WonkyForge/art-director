@@ -1,0 +1,106 @@
+{
+ "id": "photo-fade-story",
+ "title": "Full photo story",
+ "recipe": "photo-fade",
+ "tags": [
+  "story",
+  "photo"
+ ],
+ "sizeLabel": "Story",
+ "width": 1080,
+ "height": 1920,
+ "pages": [
+  {
+   "id": "p1",
+   "name": "Full photo story",
+   "bg": "#141414",
+   "elements": [
+    {
+     "id": "i56",
+     "type": "image",
+     "name": "Photo",
+     "src": "/library/assets/sample-group.jpg",
+     "x": 0,
+     "y": 0,
+     "w": 1080,
+     "h": 1920,
+     "fit": "cover"
+    },
+    {
+     "id": "r57",
+     "type": "rect",
+     "name": "Dark fade",
+     "x": 0,
+     "y": 860,
+     "w": 1080,
+     "h": 1060,
+     "fill": "linear-gradient(180deg, rgba(0,0,0,0) 0%, rgba(0,0,0,.82) 70%)"
+    },
+    {
+     "id": "t58",
+     "type": "text",
+     "name": "Label",
+     "text": "TONIGHT",
+     "x": 80,
+     "y": 1260,
+     "w": 600,
+     "h": 36,
+     "size": 30,
+     "font": "Inter",
+     "weight": 700,
+     "letterSpacing": 0.16,
+     "color": "#FFD000"
+    },
+    {
+     "id": "t59",
+     "type": "text",
+     "name": "Headline",
+     "text": "You belong\nhere.",
+     "x": 80,
+     "y": 1310,
+     "w": 920,
+     "h": 156,
+     "size": 130,
+     "font": "Sora",
+     "weight": 800,
+     "lineHeight": 1.0,
+     "letterSpacing": -0.02,
+     "color": "#FFFFFF"
+    },
+    {
+     "id": "t60",
+     "type": "text",
+     "name": "Details",
+     "text": "Thursday  •  7 PM  •  Room 204",
+     "x": 80,
+     "y": 1610,
+     "w": 920,
+     "h": 46,
+     "size": 38,
+     "font": "Inter",
+     "weight": 600,
+     "color": "#FFFFFF"
+    },
+    {
+     "id": "t61",
+     "type": "text",
+     "name": "Button",
+     "text": "Tap to join us",
+     "x": 80,
+     "y": 1700,
+     "w": 300,
+     "h": 41,
+     "size": 34,
+     "font": "Inter",
+     "weight": 700,
+     "color": "#141414",
+     "bg": "#FFD000",
+     "padX": 30,
+     "padY": 14,
+     "radius": 99,
+     "fit": "hug"
+    }
+   ]
+  }
+ ]
+}
