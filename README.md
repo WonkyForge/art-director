@@ -6,12 +6,23 @@ Art Director is a picture editor you and Claude use together, for cards, posts, 
 
 It's part of **The Studio**, with its sister app [Director](https://github.com/wonkyforge/director-mode) for video.
 
+## Get it
+The easy way: go to [wonkyforge.com/art-director](https://wonkyforge.com/art-director/), click **Get it free**, and drop the file it downloads into the Claude app's **Code** tab. Or do it by hand:
+
+1. Open the [Claude desktop app](https://claude.ai/download) and click the **Code** tab.
+2. Start a new session in your home folder (the one with your name).
+3. Paste this and send it:
+
+   > Set up Art Director from https://github.com/wonkyforge/art-director. Put it in a folder called "Art Director" in my home folder, then follow its SETUP.md.
+
+Claude downloads Art Director and the free drawing helper it needs (about 300 MB) and tells you how it's going. It asks before each step on your Mac; click **Allow**. When it's done you'll have an **Art Director** app in your Applications folder.
+
 ## What you need
 - A Mac.
 - A paid Claude account (Pro or higher) and the [Claude desktop app](https://claude.ai/download), so Claude Code works. The **Ask Claude** bar uses it.
 
 ## How to open it
-Double-click **Open Art Director.command** in this folder. A small Terminal window opens (leave it open) and the editor opens in your web browser at [localhost:4851](http://localhost:4851). Close the Terminal window to stop it. Or run `app/make-app.sh` once to get an **Art Director** app in your Applications folder, with its own window and icon.
+Open the **Art Director** app. Or double-click **Open Art Director.command** in this folder. A small Terminal window opens (leave it open) and the editor opens in your web browser at [localhost:4851](http://localhost:4851). Close the Terminal window to stop it. Or run `app/make-app.sh` once to get an **Art Director** app in your Applications folder, with its own window and icon.
 
 The first time it starts, Art Director adds two practice designs, "Party card (sample)" and "Square posts (sample)", made with free photos from Pexels. Try anything on them.
 
