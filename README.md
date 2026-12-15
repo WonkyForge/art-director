@@ -7,7 +7,7 @@ Art Director is a picture editor you and Claude use together, for cards, posts, 
 It's part of **The Studio**, with its sister app [Director](https://github.com/wonkyforge/director-mode) for video.
 
 ## Get it
-The easy way: go to [wonkyforge.com/art-director](https://wonkyforge.com/art-director/), click **Get it free**, and drop the file it downloads into the Claude app's **Code** tab. Or do it by hand:
+The easy way: go to [artdirector.wonkyforge.com](https://artdirector.wonkyforge.com), click **Get it free**, and drop the file it downloads into the Claude app's **Code** tab. Or do it by hand:
 
 1. Open the [Claude desktop app](https://claude.ai/download) and click the **Code** tab.
 2. Start a new session in your home folder (the one with your name).

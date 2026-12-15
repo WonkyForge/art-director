@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Get Art Director</title>
+<meta name="description" content="Download the setup file, drop it into Claude, and Claude sets up Art Director on your Mac.">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&family=Caveat:wght@600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../site.css">
+<style>:root{--accent:#FF6B57;--accent-deep:#B8321F;--accent-pale:#FFE9E5;--on-accent:#FFFFFF}</style>
+</head>
+<body>
+
+<div class="wrap">
+  <nav>
+    <a class="logo" href="../"><img src="../img/logo.png" alt="">Art Director</a>
+    <div class="links">
+      <a href="../#how">How it works</a>
+      <a href="../#features">What it does</a>
+    </div>
+  </nav>
+
+  <section style="padding:40px 0 30px">
+    <span class="tag">Free for Mac</span>
+    <h1 style="font-size:clamp(44px,6vw,76px);letter-spacing:-.04em;margin-top:18px">Get Art Director</h1>
+    <p class="soft" style="font-size:21px;margin-top:16px;max-width:40ch">Download one small file and drop it into Claude. Your Claude sets everything up for you.</p>
+    <div style="margin-top:30px;display:flex;align-items:center;gap:18px;flex-wrap:wrap">
+      <a class="dl" id="dl" href="../Set%20up%20Art%20Director.md" download="Set up Art Director.md">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M7 10l5 5 5-5"/><path d="M5 21h14"/></svg>
+        Download the setup file
+      </a>
+      <span class="hand" id="started" style="display:none">your download has started</span>
+    </div>
+
+    <ol class="getsteps">
+      <li>
+        <h3>Download the file</h3>
+        <p>It's called "Set up Art Director" and lands in your Downloads folder.</p>
+        <span class="fileicon">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#5E6478" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6"/></svg>
+          Set up Art Director.md
+        </span>
+      </li>
+      <li>
+        <h3>Open Claude's Code tab</h3>
+        <p>In the <a href="https://claude.ai/download">Claude desktop app</a>, click <b>Code</b> at the top. Start a new session in your home folder (the one with your name).</p>
+      </li>
+      <li>
+        <h3>Drop it in, press Return</h3>
+        <p>Drag the file into the message box and send it. Claude downloads Art Director and sets it up, about 10 minutes.</p>
+        <p class="hand" style="font-size:24px;margin-top:12px">then you start designing.</p>
+      </li>
+    </ol>
+  </section>
+
+  <section style="padding:40px 0 90px">
+    <h2 style="font-size:28px">Rather paste than drop?</h2>
+    <p class="soft" style="margin-top:12px;max-width:60ch">In the Code tab, paste this and send it instead:</p>
+    <p style="margin-top:14px;background:var(--soft-bg);border:1px solid var(--line);border-radius:14px;padding:18px;max-width:70ch">Set up Art Director from https://github.com/wonkyforge/art-director. Put it in a folder called "Art Director" in my home folder, then follow its SETUP.md.</p>
+  </section>
+</div>
+
+<footer>
+  <div class="wrap">
+    <span>Art Director is free and open source (<a href="https://github.com/wonkyforge/art-director/blob/main/LICENSE">MIT License</a>). Part of The Studio, from <a href="https://wonkyforge.com">WonkyForge</a>.</span>
+    <span><a href="https://github.com/wonkyforge/art-director">See it on GitHub</a></span>
+  </div>
+</footer>
+<script>
+  document.getElementById('dl').addEventListener('click', () => { document.getElementById('started').style.display = 'inline'; });
+</script>
+</body>
+</html>
